@@ -1,0 +1,19 @@
+@font-face {
+    font-family: 'Pixelated';
+    src: url('slkscr.ttf')  format('truetype'), 
+}
+
+.top-nav {
+  background-color: #1e1e1e;
+  border-bottom: 1px solid #00ffc9;
+  padding: 16px 30px;
+  font-size: 2rem;
+  font-weight: 600;
+  color: #00ffc9;
+  text-align: center;
+  font-family: Pixelated;
+}
+
+h1 {
+  margin: 0;
+}

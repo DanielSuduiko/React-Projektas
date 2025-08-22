@@ -1,0 +1,116 @@
+.achievement-detail {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 15px 30px 15px 30px;
+  background: #1e1e1ea1;
+  border-radius: 8px;
+  border: 1px solid #00ffc9;
+  color: #00ffc9;
+  width: 97%;
+}
+
+.achievement-row {
+    width: 97%;
+}
+
+.achievement-detail img {
+  width: 64px;
+  height: 64px;
+  object-fit: contain;
+  border-radius: 4px;
+  flex-shrink: 0;
+  border: 1px solid #00ffc9;
+}
+
+.notes-list h3 {
+    text-align: center;
+    font-family: Pixelated;
+    padding: 20px;
+    margin: 0;
+    color:#00ffc9;
+    font-size: 1.8rem;
+}
+
+.notes-list {
+    border: 1px solid #00ffc9;
+    margin-top: 20px;
+    padding: 0 40px 15px 20px;
+    width: 97%;
+    background-color: #1e1e1ea1;
+    border-radius: 8px;
+}
+
+.note-item {
+    border: 1px solid #00ffc9;
+    border-radius: 8px;
+    background: #1e1e1ea1;
+    color:#00ffc9;
+    padding: 10px 10px 0 10px;
+    width: 100%;
+    margin-top: 15px;
+}
+
+.note-header {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem; 
+}
+
+.note-date {
+  margin-left: auto; 
+  font-size: 0.85rem;
+  color: #00ffc9; 
+}
+
+.notes-section {
+    margin-top: 20px;
+    border: 1px solid #00ffc9;
+    border-radius: 8px;
+    background-color: #1e1e1ea1;
+    padding: 0 20px 15px 20px;
+    width: 98.5%;
+
+    display: flex;
+    flex-direction: column;  
+}
+
+.notes-section h3 {
+    text-align: center;
+    font-family: Pixelated;
+    padding: 20px;
+    margin: 0;
+    color:#00ffc9;
+    font-size: 1.8rem;
+}
+
+.notes-section textarea {
+    border: 1px solid #00ffc9;
+    border-radius: 8px;
+    background: #1e1e1ea1;
+    color:#00ffc9;
+    padding: 10px 10px 0 10px;
+    width: 98.5%;
+    margin-bottom: 0.5rem;  
+}
+
+.notes-section button {
+    width: 150px;
+    height:30px;
+    margin-right: 12px;
+    border: 1px solid #00ffc9;
+    border-radius: 4px;
+    background: #1e1e1ea1;
+    cursor: pointer;
+    color:#00ffc9;
+    align-self: flex-end; 
+    font-family: Pixelated;
+}
+
+.notes-section button:hover {
+    color:#1e1e1e;
+    background: #00ffc9;
+    border: 1px solid #1e1e1e;
+    transition: 0.3s;
+}

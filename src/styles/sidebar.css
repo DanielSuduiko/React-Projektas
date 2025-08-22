@@ -1,0 +1,67 @@
+@font-face {
+    font-family: 'Pixelated';
+    src: url('slkscr.ttf')  format('truetype'), 
+}
+
+.sidebar {
+  width: 120px;
+  background-color: #1e1e1e;
+  color: white;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  width: 180px;
+  border-right:solid 1px #00ffc9;
+  font-family: Pixelated;
+}
+
+.logo {
+  width: 100%;
+}
+
+.logo img{
+  width:80%;
+  height: 95%;
+  padding: 0 18px 0 18px;
+}
+
+.nav-links,
+.auth-links {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.top-section {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-top: 20px; 
+  width:100%;
+}
+
+.bottom-section {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.sidebar-link-button {
+  background: none;
+  border: none;
+  color: #00ffc9;
+  font-size: 1.5rem;
+  cursor: pointer;
+  margin-bottom: 10px;
+  text-align: center;
+  width: 100%;
+  font-family: Pixelated;
+}
+
+.sidebar-link-button:hover {
+  color: #1e1e1e;
+  background-color: #00ffc9;
+  transition: 0.3s;
+}

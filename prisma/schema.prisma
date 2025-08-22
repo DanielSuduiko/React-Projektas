@@ -1,0 +1,136 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+enum Role {
+  USER
+  ADMIN
+}
+
+model Game {
+  id           Int         @id @default(autoincrement())
+  title        String
+  description  String?     @db.Text
+  coverImage   String?
+  released     DateTime?
+  website      String?
+  metacritic   Int?
+  rating       Float?
+  ratingsCount Int?
+  background   String?
+  slug         String?     @unique
+  genres       GameGenre[]
+  platforms    String[]
+  developers   String[]
+  publishers   String[]
+  esrbRating   String?
+  createdAt    DateTime    @default(now())
+  updatedAt    DateTime?   @updatedAt
+
+  achievements Achievement[]
+  reviews      Review[]
+  userGames    UserGame[] 
+}
+
+model Genre {
+  id    Int         @id @default(autoincrement())
+  name  String      @unique
+  games GameGenre[]
+}
+
+model GameGenre {
+  game    Game  @relation(fields: [gameId], references: [id], onDelete: Cascade)
+  gameId  Int
+  genre   Genre @relation(fields: [genreId], references: [id])
+  genreId Int
+
+  @@id([gameId, genreId])
+}
+
+model Achievement {
+  id          Int     @id @default(autoincrement())
+  name        String  @default("Unknown")
+  description String
+  image       String? 
+  percent     Float? 
+  gameId      Int
+  game        Game    @relation(fields: [gameId], references: [id], onDelete: Cascade)
+
+  userAchievements UserAchievement[]
+  notes       AchievementNote[] 
+}
+
+model User {
+  id        Int      @id @default(autoincrement())
+  email     String   @unique
+  password  String 
+  createdAt DateTime @default(now())
+  role      Role     @default(USER) 
+
+  username  String?   
+  avatar    String?   
+
+  userAchievements UserAchievement[]
+  reviews          Review[]
+  userGames        UserGame[] 
+  notes     AchievementNote[] 
+}
+
+model UserAchievement {
+  id     Int  @id @default(autoincrement())
+  user   User @relation(fields: [userId], references: [id])
+  userId Int
+
+  achievement   Achievement @relation(fields: [achievementId], references: [id])
+  achievementId Int
+
+  completed Boolean  @default(false)
+  note      String? 
+  updatedAt DateTime @updatedAt
+
+  @@unique([userId, achievementId]) 
+}
+
+model Review {
+  id        Int      @id @default(autoincrement())
+  comment   String
+  rating    Int
+  createdAt DateTime @default(now())
+
+  user   User @relation(fields: [userId], references: [id])
+  userId Int
+
+  game   Game @relation(fields: [gameId], references: [id])
+  gameId Int
+}
+
+model UserGame {
+  id     Int  @id @default(autoincrement())
+  user   User @relation(fields: [userId], references: [id])
+  userId Int
+
+  game   Game @relation(fields: [gameId], references: [id])
+  gameId Int
+
+  addedAt DateTime @default(now())
+
+  @@unique([userId, gameId])
+}
+
+model AchievementNote {
+  id             Int          @id @default(autoincrement())
+  content        String
+  createdAt      DateTime     @default(now())
+  updatedAt      DateTime     @updatedAt
+
+  userId         Int
+  user           User         @relation(fields: [userId], references: [id])
+
+  achievementId  Int
+  achievement    Achievement  @relation(fields: [achievementId], references: [id])
+}

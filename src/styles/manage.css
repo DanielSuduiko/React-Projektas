@@ -1,0 +1,143 @@
+
+.manage-controls {
+  display: flex;
+  align-items: center;
+  gap: .5rem;
+  margin-bottom: .75rem;
+}
+.manage-controls .spacer { flex: 1; }
+
+.manage-search {
+  min-width: 280px;
+  padding: .45rem .6rem;
+  border-radius: 8px;
+  border: 1px solid rgba(255,255,255,.2);
+  background: rgba(0,0,0,.35);
+  color: #e8fdf8;
+}
+
+.manage-table-wrap {
+  overflow: auto;
+  border: 1px solid rgba(255,255,255,.12);
+  border-radius: 10px;
+}
+
+.manage-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.manage-table th,
+.manage-table td {
+  border: 1px solid #00ffc9;
+  padding: .55rem .6rem;
+  text-align: center;
+  white-space: nowrap;
+  width: 300px;
+  color: #00ffc9;
+}
+
+.manage-table tr:hover {
+  background: #1e1e1e;
+  transition: 0.1s;
+}
+
+
+.manage-table thead th {
+  position: sticky;
+  top: 0;
+  background: #1e1e1e;
+}
+
+.manage-table td {
+  background-color: #1e1e1ead;
+
+}
+
+.manage-empty {
+  padding: 1rem;
+  opacity: .8;
+  text-align: center;
+}
+
+.page-indicator {
+  opacity: .85;
+  padding: 0 .25rem;
+  color:#1e1e1e;
+}
+
+.manage-table button {
+  width: 150px;
+  height: 35px;
+  border: 1px solid #00ffc9;
+  border-radius: 4px;
+  background: #1e1e1e;
+  cursor: pointer;
+  color:#00ffc9;
+  align-self: flex-end; 
+  font-family: Pixelated;
+  font-size: 1.0rem;
+}
+
+.manage-table button:hover, .manage-controls button:hover {
+  border: 1px solid #1e1e1e;
+  background: #00ffc9;
+  color:#1e1e1e;
+  transition: 0.3s;
+}
+
+.manage-controls button {
+  width: 150px;
+  height: 35px;
+  border: 1px solid #00ffc9;
+  border-radius: 4px;
+  background: #1e1e1ea1;
+  cursor: pointer;
+  color:#00ffc9;
+  align-self: flex-end; 
+  font-family: Pixelated;
+  font-size: 1.0rem;
+}
+
+.manage-controls input {
+  padding: 10px;
+  font-size: 16px;
+  background-color: #444;
+  color:#00ffc9;
+  border: 1px solid #00ffc9;
+  border-radius: 8px;
+  height: 13px;
+  width: 50%;
+}
+
+.modal button {
+  background-color: #444;
+  color:#00ffc9;
+  border: 1px solid #00ffc9;
+  border-radius: 4px;
+  width: 100px;
+  height: 30px;
+}
+
+.modal button:hover {
+  background-color: #00ffc9;
+  color:#444;
+  transition: 0.3s;
+  cursor: pointer;
+}
+
+.modal textarea {
+  background: rgb(18, 18, 18);
+  color:#00ffc9;
+  border: 1px solid #00ffc9;
+  border-radius: 8px;
+}
+
+.modal select {
+  background: rgb(18, 18, 18);
+  color:#00ffc9;
+  border: 1px solid #00ffc9;
+  border-radius: 4px;
+  height: 30px;
+}
+

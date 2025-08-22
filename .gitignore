@@ -1,0 +1,25 @@
+# node
+node_modules/
+npm-debug.log*
+yarn-error.log
+.pnpm-store/
+
+# env & secrets
+.env
+.env.local
+.env.*.local
+
+# prisma sqlite db (keep migrations)
+prisma/dev.db
+prisma/dev.db-journal
+
+# vite / react
+dist/
+build/
+*.tsbuildinfo
+
+# editor cruft
+.DS_Store
+*.swp
+.idea/
+.vscode/

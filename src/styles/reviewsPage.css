@@ -1,0 +1,117 @@
+.all-reviews-container {
+    border: 1px solid #00ffc9;
+    margin-top: 20px;
+    padding: 0 40px 15px 20px;
+    width: 97%;
+    background-color: #1e1e1ea1;
+    border-radius: 8px;
+}
+
+.all-reviews-container h3 {
+    text-align: center;
+    font-family: Pixelated;
+    padding: 20px;
+    margin: 0;
+    color:#00ffc9;
+    font-size: 1.8rem;
+}
+
+.user-comment {
+    background-color: #1e1e1ea1;
+    border: 1px solid #00ffc9;
+    border-radius: 8px;
+    color: #00ffc9;
+    padding: 10px 20px;
+    margin-top: 10px;
+}
+
+.leave-a-review {
+    border: solid 1px #00ffc9;
+    border-radius: 8px;
+    margin-top: 20px;
+    padding: 0 40px 15px 20px;
+    width: 97%;
+    background-color: #1e1e1ea1;
+}
+
+.leave-a-review h3 {
+    text-align: center;
+    font-family: Pixelated;
+    padding: 20px;
+    margin: 0;
+    color:#00ffc9;
+    font-size: 1.8rem;
+}
+
+.leave-a-review textarea {
+    border: 1px solid #00ffc9;
+    border-radius: 8px;
+    background: #1e1e1ea1;
+    color:#00ffc9;
+    padding: 10px 10px 0 10px;
+    width: 98.5%;
+    margin-bottom: 0.5rem; 
+}
+
+.review-form-row {
+    display: flex;
+    gap: 1rem;
+    align-items: flex-start;
+}
+
+.rating-submit {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 0.5rem;
+}
+
+.star-rating {
+  display: inline-flex;
+  gap: 0.25rem;
+  direction: rtl; 
+  color:#00ffc9;
+}
+
+.star-rating .star {
+  font-size: 1.6rem;
+  cursor: pointer;
+  opacity: 0.5;
+  user-select: none;
+  transition: transform 0.1s ease, opacity 0.1s ease;
+}
+
+.star-rating .star.filled {
+  opacity: 1;
+}
+
+.star-rating .star:hover,
+.star-rating .star:focus-within {
+  transform: scale(1.05);
+}
+
+.star-rating input[type="radio"] {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.submit-review {
+    width: 120px;
+    height:30px;
+    border: 1px solid #00ffc9;
+    border-radius: 4px;
+    background: #1e1e1ea1;
+    cursor: pointer;
+    color:#00ffc9;
+    align-self: flex-end; 
+    font-family: Pixelated;
+    font-size: 0.7rem;
+}
+
+.submit-review:hover{
+    border: 1px solid #1e1e1e;
+    background: #00ffc9;
+    color:#1e1e1e;
+    transition: 0.3s;
+}
